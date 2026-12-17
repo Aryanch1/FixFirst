@@ -84,7 +84,7 @@ export default function WelcomeScreen() {
       >
         <View style={styles.hero}>
           <LoopMark size={56} fill={0.6} />
-          <Text style={styles.kicker}>HEATSHIELD</Text>
+          <Text style={styles.kicker}>FIXFIRST</Text>
           <Text style={styles.display}>Fix the right thing first.</Text>
           <Text style={styles.intro}>
             FixFirst helps renters and homeowners triage home problems: an urgency level, safe first steps, what not to touch, tools, a rough cost estimate, and a plain words AI coach.
